@@ -6,6 +6,8 @@ This component provides features added to PHP 8.6 core:
 - [`clamp`](https://wiki.php.net/rfc/clamp_v2)
 - `ARRAY_FILTER_USE_VALUE` constant
 - [`SortDirection`](https://wiki.php.net/rfc/sort_direction_enum)
+- `grapheme_strrev`
+- [`Io\Poll` API and `StreamPollHandle`](https://wiki.php.net/rfc/poll_api) (requires PHP >= 8.1; backed by `stream_select()`, so only the `Poll` backend is available)
 
 More information can be found in the
 [main Polyfill README](https://github.com/symfony/polyfill/blob/main/README.md).
